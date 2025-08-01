@@ -1,0 +1,1 @@
+/Users/vittoriodebonis/AndroidStudioProjectsKotlin/second_cocktail_app/build/app/intermediates/cxx/Debug/6c1o4s3u/obj/x86

@@ -1,0 +1,2 @@
+/Users/vittoriodebonis/AndroidStudioProjectsKotlin/second_cocktail_app/android/app/.cxx/Debug/6c1o4s3u/x86_64/CMakeFiles/edit_cache.dir
+/Users/vittoriodebonis/AndroidStudioProjectsKotlin/second_cocktail_app/android/app/.cxx/Debug/6c1o4s3u/x86_64/CMakeFiles/rebuild_cache.dir
